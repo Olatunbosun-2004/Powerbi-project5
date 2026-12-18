@@ -82,7 +82,9 @@ Based on the dashboard:
 - [View Dashboard Preview (PNG)](nigeria_traffic_crash_dashboard.png)
 - [View Dashboard Report (PDF)](Nigeria%20Traffic%20Crash.pdf)
 - [Download Dataset (CSV)](Nigerian_Road_Traffic_Crashes_2020_2024.csv)
-- Power BI Project File (.pbix) – Add this file to the repository if available.
+- [Download Power BI Project (.pbix)](Nigeria%20Traffic%20Crash.pbix)
+
+
 
 ## Conclusion
 
